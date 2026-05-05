@@ -1,0 +1,24 @@
+# Core PDF/layout engine
+PyMuPDF>=1.27.2
+Pillow>=10.4.0
+requests>=2.32.3
+
+# Web app
+streamlit>=1.56.0
+
+# Translation providers
+# deep-translator is convenient for prototypes. For private/production documents,
+# prefer LibreTranslate self-hosted, a paid translation API, or OpenAI.
+deep-translator>=1.11.4
+openai>=2.33.0
+
+# Optional OCR mode. Also install the system Tesseract binary separately.
+pytesseract>=0.3.13
+
+# Optional right-to-left script shaping. Useful for Arabic/Persian/Urdu/Hebrew.
+arabic-reshaper>=3.0.0
+python-bidi>=0.6.0
+
+# Developer/test helpers
+tqdm>=4.66.5
+pytest>=8.0.0

@@ -1,0 +1,10 @@
+[project]
+name = "pdf-layout-translator"
+version = "1.0.0"
+description = "Layout-preserving PDF translation app using PyMuPDF and pluggable translation providers."
+requires-python = ">=3.10"
+readme = "README.md"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

@@ -1,0 +1,7 @@
+[server]
+# Streamlit defaults to 200 MB uploads. Raise this for large PDFs.
+# You can increase it further based on your server RAM/disk.
+maxUploadSize = 2048
+
+[browser]
+gatherUsageStats = false
